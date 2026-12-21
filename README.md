@@ -1,6 +1,3 @@
-Here's the README in clean markdown — copy the whole block below and paste it into your `README.md` file:
-
-```markdown
 # Movie Reservation System
 
 A full-stack movie ticket booking app. Users can browse movies, pick showtimes, choose seats, pay with Stripe, and manage their reservations. Admins can manage movies, screens, seats, showtimes, pricing, and view reservation reports.
